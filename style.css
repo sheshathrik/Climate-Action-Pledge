@@ -1,0 +1,193 @@
+:root {
+    --primary:#00796b;
+    --secondary:#004d40;
+    --accent:#f9a825;
+    --light:#e0f2f1;
+    --card:#ffffff;
+    --text:#112;
+    --muted:#555;
+    --radius:12px;
+    --shadow:0 8px 20px rgba(0,0,0,0.08);
+    --max-width:1100px;
+  }
+  
+  *{box-sizing:border-box}
+  body {
+    margin:0;
+    font-family:'Open Sans',sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.5;
+  }
+  
+  h1,h2,h3,h4 {
+    font-family:'Poppins',sans-serif;
+    color:var(--secondary);
+    margin-top:0;
+  }
+  
+  .wrap {max-width:var(--max-width);margin:30px auto;padding:20px;}
+  
+  /* ---------- HEADER ---------- */
+  header.hero {
+    background:linear-gradient(135deg,#b2dfdb,#80cbc4);
+    padding:48px 32px;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    box-shadow:var(--shadow);
+    color:var(--secondary);
+  }
+  
+  .hero h1 {font-size:1.8rem;margin:0;}
+  .hero p {margin:10px 0 0;font-weight:500;color:#033;}
+  .cta {
+    background:var(--accent);
+    color:#000;
+    border:none;
+    padding:12px 22px;
+    border-radius:999px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+    font-family:'Poppins',sans-serif;
+  }
+  .cta:hover {background:#ffca28;}
+  
+  /* ---------- KEY ---------- */
+  .kpi-row {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:18px;
+    margin:24px 0;
+  }
+  .kpi {
+    background:var(--card);
+    padding:20px;
+    border-radius:14px;
+    box-shadow:var(--shadow);
+    text-align:center;
+  }
+  .kpi h3 {font-size:1rem;color:var(--primary);margin:0;}
+  .kpi p {font-weight:700;font-size:1.4rem;margin:6px 0 0;color:var(--secondary);}
+  
+  /* ---------- Form ---------- */
+  .main-grid {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:30px;
+    margin-top:20px;
+  }
+  @media(min-width:900px){
+    .main-grid {grid-template-columns:520px 1fr;align-items:start;}
+  }
+  
+  .card {
+    background:var(--card);
+    padding:24px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  form label {display:block;font-weight:600;margin-top:10px;color:var(--secondary);}
+  input[type="text"],input[type="email"],input[type="tel"],select {
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-top:6px;
+    font-family:'Open Sans',sans-serif;
+  }
+  .commitments {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;
+    margin-top:12px;
+  }
+  .commitments label {
+    background:#f1f8e9;
+    border:1px solid #dce7d1;
+    border-radius:8px;
+    padding:8px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    cursor:pointer;
+  }
+  .privacy {font-size:0.8rem;color:var(--muted);margin:10px 0;}
+  .submit-btn {
+    background:var(--primary);
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    padding:10px 16px;
+    font-weight:600;
+    font-family:'Poppins',sans-serif;
+    width:100%;
+    cursor:pointer;
+    transition:0.3s;
+  }
+  .submit-btn:hover {background:#00695c;}
+  
+  /* ---------- Certificate ---------- */
+  .cert-column {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+  }
+  .certificate {
+    background:#fff;
+    border-radius:16px;
+    padding:30px;
+    max-width:520px;
+    width:100%;
+    text-align:center;
+    box-shadow:var(--shadow);
+    border-top:6px solid var(--accent);
+    color:#000;
+  }
+  .certificate h2 {font-size:1.3rem;color:var(--primary);}
+  .cert-name {font-size:1.4rem;font-weight:700;margin:8px 0;color:#000;}
+  .cert-sub {color:#111;}
+  .cert-title {font-weight:700;}
+  .cert-rating {margin-top:10px;font-size:1.2rem;letter-spacing:3px;}
+  .cert-date {margin-top:8px;font-size:0.85rem;color:#444;}
+  .cert-actions {
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  .btn-light {
+    background:#fff;
+    border:1px solid #ccc;
+    padding:8px 14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    font-family:'Poppins',sans-serif;
+  }
+  .btn-light:hover {background:#f4f4f4;}
+  
+  /* ---------- Pledge Wall ---------- */
+  .wall {margin-top:30px;}
+  .table-wrap {
+    overflow:auto;
+    background:#fff;
+    border-radius:12px;
+    padding:10px;
+    box-shadow:var(--shadow);
+  }
+  table {
+    width:100%;
+    border-collapse:collapse;
+    font-size:0.95rem;
+  }
+  th,td {padding:8px;text-align:left;border-bottom:1px solid #eee;}
+  th {background:#e0f2f1;color:#004d40;font-weight:600;}
+  
+  .fade-in {animation:fadeIn .4s ease both;}
+  @keyframes fadeIn {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  

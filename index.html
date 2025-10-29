@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Climate Action Pledge 🌎</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header class="hero fade-in">
+      <div>
+        <h1>Take the Climate Action Pledge 🌱</h1>
+        <p>Your commitment can change our planet — pledge now and inspire others!</p>
+      </div>
+      <button class="cta" id="ctaTake">Take the Pledge</button>
+    </header>
+
+    <!-- KEY -->
+    <section class="fade-in">
+      <div class="kpi-row">
+        <div class="kpi"><h3>🎯 Target</h3><p>1,000,000</p></div>
+        <div class="kpi"><h3>✅ Achieved</h3><p id="pledgeCount">0</p></div>
+        <div class="kpi"><h3>👩‍🎓 Students</h3><p id="studentsCount">0</p></div>
+        <div class="kpi"><h3>💼 Professionals</h3><p id="professionalsCount">0</p></div>
+      </div>
+    </section>
+
+    <!-- CLIMATE -->
+    <section class="fade-in">
+      <h2>Why Take Climate Action?</h2>
+      <p class="why-text">
+        Small actions add up! Save energy, reduce waste, and inspire your peers — every pledge
+        strengthens the movement for a sustainable future.
+      </p>
+    </section>
+
+    <!-- MAIN GRID -->
+    <div class="main-grid">
+      <!-- Form -->
+      <div class="card fade-in">
+        <h3>Make Your Pledge</h3>
+        <form id="pledgeForm" novalidate>
+          <label>Name*</label><input id="name" type="text" required>
+          <label>Email*</label><input id="email" type="email" required>
+          <label>Mobile Number*</label><input id="mobile" type="tel" required>
+          <label>State</label><input id="state" type="text">
+          <label>Profile Type</label>
+          <select id="profile">
+            <option value="Student">Student</option>
+            <option value="Working Professional">Working Professional</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <h4>Commitment Themes</h4>
+          <div class="commitments" id="commitments">
+            <label><input type="checkbox" value="Reduce Plastic"> Reduce Plastic Use</label>
+            <label><input type="checkbox" value="Plant Trees"> Plant More Trees</label>
+            <label><input type="checkbox" value="Save Energy"> Save Energy</label>
+            <label><input type="checkbox" value="Use Public Transport"> Use Public Transport</label>
+            <label><input type="checkbox" value="Recycle"> Recycle Regularly</label>
+            <label><input type="checkbox" value="Spread Awareness"> Spread Awareness</label>
+          </div>
+
+          <p class="privacy">📋 Mobile Number and Email are used for validation only, and never displayed publicly.</p>
+          <button class="submit-btn" type="submit">Submit Pledge</button>
+        </form>
+      </div>
+
+      <!-- Certificate -->
+      <div class="cert-column fade-in">
+        <div id="certificatePreview" class="certificate">
+          <h2>🌿 Climate Action Certificate</h2>
+          <div class="cert-name" id="certNameDisplay">Your Name Here</div>
+          <div class="cert-sub">is officially</div>
+          <div class="cert-title">Cool Enough to Care!</div>
+          <div class="cert-rating" id="certRatingDisplay">⭐️⭐️⭐️</div>
+          <div class="cert-date">Issued: <span id="certDate">—</span></div>
+        </div>
+
+        <div class="cert-actions">
+          <button id="downloadCert" class="cta" disabled>Download Certificate</button>
+          <button id="another" class="btn-light">Take Another Pledge</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pledge Wall -->
+    <section class="wall fade-in">
+      <h3>Pledge Wall</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Name</th><th>Date</th><th>State</th><th>Profile</th><th>⭐</th></tr>
+          </thead>
+          <tbody id="wallBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
